@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "Figtree";
+    src: url(assets/fonts/Figtree-VariableFont_wght.ttf);
+}
+
+body {
+    overflow-y: hidden;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100dvh;
+    font-family: "Figtree";
+    background-color: hsl(47, 88%, 63%);
+    font-size: 16px;
+}
+
+.container {
+    background-color: white;
+    width: 275px;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid black;
+    box-shadow: 8px 8px 0px black;
+    margin-bottom: 10px;
+}
+
+.cima {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.tag {
+    background-color: hsl(47, 88%, 63%);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.date {
+    color: #121212
+}
+
+.title {
+    font-size: 20px;
+}
+
+.description {
+    color: #6b6b6b;
+}
+
+.autor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.autor-img {
+    width: 12%;
+}
+
+.autor-name {
+    font-weight: 900;
+}
